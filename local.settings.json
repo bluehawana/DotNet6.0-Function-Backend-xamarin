@@ -1,0 +1,9 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "DefaultEndpointsProtocol=https;AccountName=hzexb13e;AccountKey=REDACTED_ROTATE_ME;EndpointSuffix=core.windows.net",
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet",
+     "CosmosDBConnection": "AccountEndpoint=https://coins.documents.azure.com:443/;AccountKey=REDACTED_ROTATE_ME",
+     "AzureSignalRConnectionString": "Endpoint=https://cryptowallet.service.signalr.net;AccessKey=REDACTED_ROTATE_ME;Version=1.0;"
+  }
+}
